@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CineVerso | Películas ilimitadas en 4K, sin anuncios</title>
+  <meta name="description" content="Mira más de 12.000 películas en 4K HDR sin anuncios: estrenos, clásicos y cine latinoamericano. Prueba CineVerso gratis durante 7 días.">
+  <meta name="theme-color" content="#0b1426">
+  <meta property="og:title" content="CineVerso | Películas ilimitadas en 4K, sin anuncios">
+  <meta property="og:description" content="Mira más de 12.000 películas en 4K HDR sin anuncios: estrenos, clásicos y cine latinoamericano. Prueba CineVerso gratis durante 7 días.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon (SVG en línea, sin peticiones extra) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23f5a524'/%3E%3Cpath d='M38 28l36 22-36 22z' fill='%230b1426'/%3E%3C/svg%3E">
+
+  <!-- Google Fonts: Plus Jakarta Sans (preconnect para cargar más rápido) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 + Bootstrap Icons vía CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Estilos propios de la marca -->
+  <link href="css/styles.css" rel="stylesheet">
+  <!-- Precarga de la imagen principal (mejora el LCP) -->
+  <link rel="preload" as="image" href="img/hero.jpg" fetchpriority="high">
+</head>
+<body>
+  <!-- Accesibilidad: saltar directamente al contenido -->
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <!-- ===================== NAVBAR FIJA ===================== -->
+  <header>
+    <nav class="navbar navbar-expand-lg fixed-top cv-navbar" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand cv-brand" href="index.html" aria-label="CineVerso, ir al inicio">
+          <span class="cv-brand__icon" aria-hidden="true"><i class="bi bi-play-fill"></i></span>
+          <span>Cine<span class="accent">Verso</span></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menú de navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto mb-3 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html" aria-current="page">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="productos.html">Planes y servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="clientes.html">Clientes</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+          <div class="d-flex gap-2">
+            <a class="btn btn-cv-accent btn-sm px-4 py-2" href="productos.html#planes">Prueba gratis 7 días</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero__media" src="img/hero.jpg" alt="" width="1600" height="912" fetchpriority="high" decoding="async">
+      <div class="container py-5">
+        <div class="row">
+          <div class="col-lg-8 col-xl-7">
+            <p class="hero-badge mb-4"><span class="tag">ESTRENO</span> Nuevas películas cada viernes</p>
+            <h1 id="hero-title" class="mb-4">El cine que amas, <span class="highlight">en tu sala.</span></h1>
+            <p class="lead mb-5">Más de 12.000 películas en 4K HDR, sin anuncios y sin permanencia. Estrenos de taquilla, clásicos y lo mejor del cine latinoamericano desde $14.900 al mes.</p>
+            <div class="d-flex flex-wrap gap-3 mb-5">
+              <a href="productos.html#planes" class="btn btn-cv-accent btn-lg"><i class="bi bi-play-circle-fill me-2" aria-hidden="true"></i>Prueba gratis 7 días</a>
+              <a href="#catalogo" class="btn btn-cv-ghost btn-lg">Ver planes y precios</a>
+            </div>
+            <dl class="hero-stats d-flex flex-wrap gap-5 mb-0">
+              <div><dt>12.000+</dt><dd>películas disponibles</dd></div>
+              <div><dt>1,2 M</dt><dd>suscriptores activos</dd></div>
+              <div><dt>4,8 ★</dt><dd>en App Store y Google Play</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CARACTERÍSTICAS ===================== -->
+    <section class="section" aria-labelledby="features-title">
+      <div class="container">
+        <div class="text-center mx-auto mb-5" style="max-width:720px">
+          <span class="eyebrow">Por qué CineVerso</span>
+          <h2 id="features-title" class="section-title">Todo lo que necesitas para una noche de película perfecta</h2>
+          <p class="section-lead mx-auto">Diseñamos cada detalle para que solo te preocupes por elegir qué ver.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true"><i class="bi bi-film"></i></div>
+              <h3 class="h5 mb-2">Más de 12.000 títulos</h3>
+              <p class="text-muted-cv mb-0">Estrenos de taquilla, clásicos restaurados, cine independiente y documentales premiados, con nuevas películas cada viernes.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true"><i class="bi bi-badge-4k"></i></div>
+              <h3 class="h5 mb-2">Calidad hasta 4K HDR</h3>
+              <p class="text-muted-cv mb-0">Imagen 4K con HDR10 y Dolby Vision, sonido Dolby Atmos y transmisión adaptable que se ajusta a tu conexión.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true"><i class="bi bi-download"></i></div>
+              <h3 class="h5 mb-2">Descarga y ve sin internet</h3>
+              <p class="text-muted-cv mb-0">Guarda hasta 40 películas en tu celular o tablet y disfrútalas en el avión, el bus o donde no haya señal.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true"><i class="bi bi-people"></i></div>
+              <h3 class="h5 mb-2">Perfiles para toda la familia</h3>
+              <p class="text-muted-cv mb-0">Hasta 6 perfiles con recomendaciones personales y un modo infantil con control parental por PIN.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true"><i class="bi bi-translate"></i></div>
+              <h3 class="h5 mb-2">Doblaje y subtítulos</h3>
+              <p class="text-muted-cv mb-0">Audio en español latino, inglés y portugués, subtítulos en 8 idiomas y audiodescripción para personas con discapacidad visual.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true"><i class="bi bi-shield-check"></i></div>
+              <h3 class="h5 mb-2">Sin anuncios ni permanencia</h3>
+              <p class="text-muted-cv mb-0">Cero interrupciones publicitarias. Cambia o cancela tu plan en dos clics, cuando quieras y sin penalidades.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== RESUMEN DE PRODUCTOS ===================== -->
+    <section id="catalogo" class="section bg-surface" aria-labelledby="products-title">
+      <div class="container">
+        <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-end gap-3 mb-5">
+          <div>
+            <span class="eyebrow">Planes</span>
+            <h2 id="products-title" class="section-title mb-2">Un plan para cada forma de ver cine</h2>
+            <p class="section-lead mb-0">Precios en pesos colombianos, IVA incluido. Cancela cuando quieras.</p>
+          </div>
+          <a href="productos.html" class="btn btn-cv-primary">Ver todos los planes <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="product-card">
+              <div class="product-card__media">
+                <img src="img/plan-movil.jpg" alt="Persona viendo una película en su celular dentro de un tren" width="1024" height="768" loading="lazy" decoding="async">
+                
+              </div>
+              <div class="product-card__body">
+                <h3 class="h5 mb-1">Plan Móvil</h3>
+                <p class="text-muted-cv">Ideal para ver en el celular o la tablet, en cualquier lugar.</p>
+                <p class="product-card__price mb-3">$14.900 <small>COP / mes</small></p>
+                <a href="productos.html#planes" class="btn btn-cv-outline">Ver plan <span class="visually-hidden">Plan Móvil</span></a>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="product-card">
+              <div class="product-card__media">
+                <img src="img/plan-estandar.jpg" alt="Televisor inteligente en una sala moderna mostrando el catálogo de películas" width="1024" height="768" loading="lazy" decoding="async">
+                <span class="product-card__badge">Más elegido</span>
+              </div>
+              <div class="product-card__body">
+                <h3 class="h5 mb-1">Plan Estándar HD</h3>
+                <p class="text-muted-cv">Full HD en 2 pantallas a la vez, para tu TV y tus dispositivos.</p>
+                <p class="product-card__price mb-3">$24.900 <small>COP / mes</small></p>
+                <a href="productos.html#planes" class="btn btn-cv-outline">Ver plan <span class="visually-hidden">Plan Estándar HD</span></a>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="product-card">
+              <div class="product-card__media">
+                <img src="img/plan-premium.jpg" alt="Sala de cine en casa con butacas rojas y pantalla gigante" width="1024" height="768" loading="lazy" decoding="async">
+                
+              </div>
+              <div class="product-card__body">
+                <h3 class="h5 mb-1">Plan Premium 4K</h3>
+                <p class="text-muted-cv">4K HDR y Dolby Atmos en 4 pantallas. La experiencia de cine total.</p>
+                <p class="product-card__price mb-3">$34.900 <small>COP / mes</small></p>
+                <a href="productos.html#planes" class="btn btn-cv-outline">Ver plan <span class="visually-hidden">Plan Premium 4K</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIOS ===================== -->
+    <section class="section bg-navy" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="text-center mx-auto mb-5" style="max-width:720px">
+          <span class="eyebrow">Lo que dicen</span>
+          <h2 id="testimonials-title" class="section-title">Más de un millón de cinéfilos ya cambiaron su noche de película</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 reveal">
+            <figure class="testimonial-card m-0">
+              <div class="stars" aria-label="Calificación: 5 de 5 estrellas"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i></div>
+              <blockquote class="mb-0"><p class="mb-0">“Cancelé otras dos plataformas. Aquí mis hijos tienen su perfil infantil seguro y nosotros vemos los estrenos el mismo mes que salen de cine.”</p></blockquote>
+              <figcaption class="testimonial-author mt-4">
+                <span class="avatar" aria-hidden="true">VR</span>
+                <span><strong class="d-block">Valentina Ríos</strong><small class="text-muted-cv">Medellín · Plan Familiar</small></span>
+              </figcaption>
+            </figure>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <figure class="testimonial-card m-0">
+              <div class="stars" aria-label="Calificación: 5 de 5 estrellas"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i></div>
+              <blockquote class="mb-0"><p class="mb-0">“La calidad 4K con Dolby Atmos en mi sala es de otro nivel. Y la curaduría de cine latinoamericano no la encuentro en ningún otro lado.”</p></blockquote>
+              <figcaption class="testimonial-author mt-4">
+                <span class="avatar" aria-hidden="true">AM</span>
+                <span><strong class="d-block">Andrés Molina</strong><small class="text-muted-cv">Bogotá · Plan Premium 4K</small></span>
+              </figcaption>
+            </figure>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <figure class="testimonial-card m-0">
+              <div class="stars" aria-label="Calificación: 5 de 5 estrellas"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i></div>
+              <blockquote class="mb-0"><p class="mb-0">“Descargo películas antes de mis viajes en bus y las veo sin datos. Por lo que cuesta, es lo mejor que he pagado este año.”</p></blockquote>
+              <figcaption class="testimonial-author mt-4">
+                <span class="avatar" aria-hidden="true">CH</span>
+                <span><strong class="d-block">Camila Herrera</strong><small class="text-muted-cv">Cali · Plan Móvil</small></span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="text-center mt-5">
+          <a href="clientes.html" class="btn btn-cv-ghost">Leer más historias</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA final -->
+    <section class="section" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+              <h2 id="cta-title" class="section-title mb-2">Tu primera semana de cine corre por nuestra cuenta</h2>
+              <p class="text-soft mb-0 fs-5" style="color:rgba(255,255,255,.8)">7 días gratis en cualquier plan. Sin tarjeta para empezar en el Plan Móvil.</p>
+            </div>
+            <div class="col-lg-4 d-flex flex-wrap gap-2 justify-content-lg-end">
+              <a href="productos.html#planes" class="btn btn-cv-accent btn-lg">Empezar gratis</a>
+              <a href="contacto.html" class="btn btn-cv-ghost btn-lg">Hablar con ventas</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="cv-footer" aria-labelledby="footer-title">
+    <div class="container">
+      <h2 id="footer-title" class="visually-hidden">Información de CineVerso</h2>
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <a class="cv-brand mb-3 text-decoration-none" href="index.html">
+            <span class="cv-brand__icon" aria-hidden="true"><i class="bi bi-play-fill"></i></span>
+            <span>Cine<span class="accent">Verso</span></span>
+          </a>
+          <p class="mt-3">La plataforma latinoamericana para ver películas en casa: estrenos, clásicos y cine independiente en hasta 4K, sin anuncios.</p>
+          <div class="footer-social d-flex gap-2 mt-4">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="CineVerso en Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="CineVerso en Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="CineVerso en TikTok"><i class="bi bi-tiktok" aria-hidden="true"></i></a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="CineVerso en YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+            <a href="https://x.com/" target="_blank" rel="noopener" aria-label="CineVerso en X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h2>Explorar</h2>
+          <ul>
+              <li><a href="index.html">Inicio</a></li>
+              <li><a href="nosotros.html">Nosotros</a></li>
+              <li><a href="productos.html">Planes y servicios</a></li>
+              <li><a href="clientes.html">Clientes</a></li>
+              <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h2>Ayuda</h2>
+          <ul>
+            <li><a href="contacto.html#faq">Preguntas frecuentes</a></li>
+            <li><a href="contacto.html">Centro de soporte</a></li>
+            <li><a href="productos.html#planes">Cambiar de plan</a></li>
+            <li><a href="contacto.html">Términos y privacidad</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h2>Estrenos en tu correo</h2>
+          <p>Recibe cada viernes las películas que llegan a CineVerso.</p>
+          <form id="newsletterForm" class="newsletter d-flex gap-2" novalidate>
+            <label for="newsletterEmail" class="visually-hidden">Correo electrónico</label>
+            <input id="newsletterEmail" type="email" class="form-control" placeholder="tu@correo.com" autocomplete="email" aria-describedby="newsletterMsg" required>
+            <button class="btn btn-cv-accent px-3" type="submit" aria-label="Suscribirme"><i class="bi bi-send-fill" aria-hidden="true"></i></button>
+          </form>
+          <p id="newsletterMsg" class="small mt-2 mb-0" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2">
+        <p class="mb-0">© <span data-year>2026</span> CineVerso S.A.S. · Bogotá, Colombia. Todos los derechos reservados.</p>
+        <p class="mb-0">Hecho con <i class="bi bi-heart-fill text-amber" aria-hidden="true"></i><span class="visually-hidden">amor</span> por amantes del cine.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Volver arriba"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+
+  <!-- Scripts: Bootstrap + módulos propios (defer = no bloquean el renderizado) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+  <script src="js/modules/navbar.js" defer></script>
+  <script src="js/modules/reveal.js" defer></script>
+  <script src="js/modules/counters.js" defer></script>
+  <script src="js/modules/filters.js" defer></script>
+  <script src="js/modules/contact-form.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

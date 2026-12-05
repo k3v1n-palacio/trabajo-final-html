@@ -1,0 +1,19 @@
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 0%;
+    color: #444444;
+    background-color: #fff;
+}
+header{
+    padding: 15px 30px;
+    margin: 2px solid #cccccc;
+    overflow: hidden;
+}
+.logo{
+    float: left;
+    font-size: 35px;
+    font-weight: bold;
+}
+.secciontitulo{
+    
+}

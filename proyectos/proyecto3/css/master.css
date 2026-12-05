@@ -1,0 +1,103 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0%;
+    color: #444444;
+    background-color: #fff;
+}
+/* encabezado */
+header{
+    padding: 15px 30px;
+    border-bottom: 2px solid #cccccc ;/* border- borde y tiene las cuatro pociciones */
+    overflow: hidden;/* el encabezado envuelba el menu flotante */
+}
+.logo{
+    float: left; /* el logo se va a la izquierda */
+    font-size:32px ;
+    font-weight: bold;
+}
+nav{
+    float: right; /* elementos a la derecha */
+}
+nav a {
+    margin-left: 25px;
+    line-height: 28px;
+    color: #444444;
+    text-decoration: none; /* elimina la linea del hipervinculo */
+}
+.titulo-pagina{
+    text-align: center;
+    margin: 30px 0;   
+}
+.titulo-pagina h1{
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+.contenedor{
+    margin: 10px 30px 30px 30px;
+    overflow: hidden;
+}
+.formulario{
+    float: left;
+    width: 45%;
+    padding: 25px;
+    border: 2px solid;
+    border-radius: 10px;
+    box-sizing: border-box;
+
+}
+.info-contacto{
+    float: right;
+    width: 45%;
+    padding: 25px;
+    border: 2px solid;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+input, textarea{
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #444444;
+    border-radius: 10px;
+    font-size:14px ;
+    box-sizing: border-box;
+}
+button{
+    margin-top: 20px;
+    padding: 10px 5px;
+    border: solid 2px #444444;
+    border-radius: 8px;
+    background-color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+}
+/*  */
+button:hover{
+    background-color: #eeeeee;
+
+}
+
+.info-contacto p {
+    margin-bottom: 18px;
+}
+
+.mapa{
+    height: 360px;
+    line-height: 360px;
+    margin-top: 20px;
+    border: 2px solid #444444;
+    border-radius: 6px;
+    color: #777;
+}
+footer{
+    clear: both;
+    padding: 25px;
+    text-align: center;
+    background-color: #c2aaaa6b;
+    border-top: 2px solid #cccccc;
+    margin-top: 25px;
+}

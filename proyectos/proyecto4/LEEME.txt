@@ -1,0 +1,21 @@
+# CINESTREAM — Sitio web corporativo
+Plataforma de streaming de peliculas. Sitio de 5 paginas, 100% HTML/CSS/JS puro.
+
+## Estructura
+- index.html      -> Inicio (hero, beneficios, planes, testimonios, CTA)
+- nosotros.html   -> Historia, mision/vision/valores, equipo, contadores animados
+- productos.html  -> Catalogo con filtro por categoria + 3 planes de suscripcion
+- clientes.html   -> Slider de testimonios, logos, casos de exito
+- contacto.html   -> Formulario validado, datos de contacto, mapa, redes sociales
+- css/styles.css  -> Estilos completos (mobile-first, responsive)
+- js/main.js      -> Menu hamburguesa, scroll reveal, filtros, slider, validacion
+
+## Como usarlo
+1. Descomprime la carpeta.
+2. Abre index.html con doble clic en cualquier navegador. No requiere servidor.
+
+## Personalizacion rapida
+- Colores: edita las variables en :root de css/styles.css (--accent, --bg, etc.)
+- Contenido: cada pagina es un archivo HTML independiente, edita el texto directamente.
+- Mapa: en contacto.html cambia el iframe de OpenStreetMap por tu direccion.
+- Peliculas: en productos.html, edita el bloque .movies (data-category para el filtro).

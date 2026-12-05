@@ -1,0 +1,20 @@
+/* hay 3 formas para trabajar en css
+   Nombre de la etiqueta css
+   por medio de un id debe ser unico
+   por medio de las clases se pueden reutilizar indefinidasmente */
+   body{/* propiedades */
+    /*background tiene color, img, y solo  */
+    background-color: rgb(146, 53, 53) ; /* color del fondo */
+    color: ;/* color texto */
+    font-family:'Courier New', Courier, monospace; /* estilo del texto */
+    font-size: 50px; /* tamano del texto */
+    font-weight: 700 ; /* para darle niveles a la negrilla la letra*/
+}
+header{
+    background-color: aqua;
+    /* margin - padding */
+    margin: 25px; /* separar los cuadros */
+    padding: 15px; /* separar elementos de los cuadros */
+    text-align: center; /* alinear el texto al centro */
+    
+}

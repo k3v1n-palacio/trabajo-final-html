@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacta con CineStream: formulario, teléfono, correo, horarios y ubicación de nuestras oficinas en Madrid.">
+  <meta name="theme-color" content="#0c1017">
+  <title>CineStream — Contacto | Soporte, planes y ubicación</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f0b429'/%3E%3Cpath d='M13 11l8 5-8 5z' fill='%23141205'/%3E%3C/svg%3E">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="logo" aria-label="CineStream — Inicio">
+        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#f0b429"/><path d="M13 11l8 5-8 5z" fill="#141205"/></svg>
+        Cine<b>Stream</b>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="index.html" >Inicio</a>
+        <a href="nosotros.html" >Nosotros</a>
+        <a href="productos.html" >Productos</a>
+        <a href="clientes.html" >Clientes</a>
+        <a href="contacto.html" class="active">Contacto</a>
+        <a href="contacto.html" class="btn btn--primary nav__cta">Prueba gratis</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Inicio</a> / Contacto</p>
+      <span class="eyebrow">Estamos para ayudarte</span>
+      <h1>Hablemos de cine</h1>
+      <p class="lead">¿Dudas sobre planes, facturación o contenido? Nuestro equipo responde en menos de 24 horas.</p>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container grid-2" style="align-items:start">
+      <div class="reveal">
+        <span class="eyebrow">Envíanos un mensaje</span>
+        <h2>Completa el formulario</h2>
+        <p class="lead" style="margin-bottom:30px">Cuéntanos qué necesitas y te responderemos lo antes posible.</p>
+        <form class="form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="nombre">Nombre completo *</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Ej. María González" required>
+            </div>
+            <div class="field">
+              <label for="email">Correo electrónico *</label>
+              <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="asunto">Asunto</label>
+            <select id="asunto" name="asunto">
+              <option>Quiero empezar la prueba gratis</option>
+              <option>Dudas sobre los planes</option>
+              <option>Soporte técnico</option>
+              <option>Alianzas y empresas</option>
+              <option>Prensa y medios</option>
+              <option>Otro tema</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="mensaje">Mensaje *</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Escribe aquí tu mensaje..." required></textarea>
+          </div>
+          <div class="form-msg" id="formMsg" role="alert"></div>
+          <button type="submit" class="btn btn--primary btn--lg btn--block">Enviar mensaje</button>
+          <small style="color:var(--muted);text-align:center">Al enviar aceptas nuestra <a href="#" style="color:var(--accent)">política de privacidad</a>.</small>
+        </form>
+      </div>
+      <div class="reveal d1">
+        <div class="card" style="padding:34px 30px">
+          <span class="eyebrow">Información de contacto</span>
+          <ul class="contact-info">
+            <li>
+              <span class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+              <div><b>Dirección</b><p>Av. del Cine 42, 3º planta<br>28004 Madrid, España</p></div>
+            </li>
+            <li>
+              <span class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg></span>
+              <div><b>Teléfono</b><p><a href="tel:+34900123456" style="color:var(--accent)">+34 900 123 456</a><br>Lun a Vie, 9:00 – 18:00</p></div>
+            </li>
+            <li>
+              <span class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg></span>
+              <div><b>Correo</b><p><a href="mailto:hola@cinestream.tv" style="color:var(--accent)">hola@cinestream.tv</a><br>Respondemos en menos de 24 h</p></div>
+            </li>
+            <li>
+              <span class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+              <div><b>Horario de atención</b><p>Lunes a Viernes: 9:00 – 18:00<br>Sábados: 10:00 – 14:00</p></div>
+            </li>
+          </ul>
+          <div class="socials">
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="#" aria-label="X / Twitter"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-6.8 7.8L23.3 22h-6.3l-4.9-6.4L6.5 22H3.4l7.3-8.3L1 2h6.5l4.4 5.9L18.9 2zm-1.1 18h1.7L7.6 3.8H5.7L17.8 20z"/></svg></a>
+            <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.5 12s0-3.4-.4-5a2.7 2.7 0 00-1.9-1.9C18.4 4.5 12 4.5 12 4.5s-6.4 0-8.2.6a2.7 2.7 0 00-1.9 1.9c-.4 1.6-.4 5-.4 5s0 3.4.4 5a2.7 2.7 0 001.9 1.9c1.8.6 8.2.6 8.2.6s6.4 0 8.2-.6a2.7 2.7 0 001.9-1.9c.4-1.6.4-5 .4-5z"/><path d="M10 15.5v-7l6 3.5-6 3.5z" fill="currentColor" stroke="none"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Encuéntranos</span>
+        <h2>Nuestras oficinas en Madrid</h2>
+        <p class="lead">Estamos en el corazón de la ciudad, cerca del barrio de las Letras. ¡Ven a visitarnos!</p>
+      </div>
+      <div class="map-frame reveal">
+        <iframe title="Mapa de ubicación de CineStream" loading="lazy"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=-3.7060%2C40.4140%2C-3.6890%2C40.4240&layer=mapnik&marker=40.4190%2C-3.6975"
+          referrerpolicy="no-referrer"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="logo">
+            <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#f0b429"/><path d="M13 11l8 5-8 5z" fill="#141205"/></svg>
+            Cine<b>Stream</b>
+          </a>
+          <p>La plataforma de streaming pensada para los verdaderos amantes del cine. Miles de películas, series y documentales en alta definición, disponibles cuando y donde quieras.</p>
+        </div>
+        <div>
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="clientes.html">Clientes</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Términos y condiciones</a></li>
+            <li><a href="#">Política de privacidad</a></li>
+            <li><a href="#">Política de cookies</a></li>
+            <li><a href="#">Derechos de autor</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="mailto:hola@cinestream.tv">hola@cinestream.tv</a></li>
+            <li><a href="tel:+34900123456">+34 900 123 456</a></li>
+            <li><a href="contacto.html">Av. del Cine 42, Madrid</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year"></span> CineStream S.L. Todos los derechos reservados.</span>
+        <span>Hecho con pasión por el séptimo arte.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
